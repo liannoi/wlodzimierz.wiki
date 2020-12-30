@@ -139,11 +139,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint             | Critical | Ready |
 |--------------|----------------------|----------|-------|
-| ```GET```    | /groups              | Yes      | No    |
-| ```POST```   | /groups              | Yes      | No    |
-| ```PUT```    | /groups/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /groups/*```{id}```* | Yes      | No    |
-| ```GET```    | /groups/*```{id}```* | Yes      | No    |
+| ```GET```    | /groups              | Yes      | Yes   |
+| ```POST```   | /groups              | Yes      | Yes   |
+| ```PUT```    | /groups/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /groups/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /groups/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /groups/filter       | No       | No    |
 
 ---
@@ -162,14 +162,14 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint                      | Critical | Ready |
 |--------------|-------------------------------|----------|-------|
-| ```GET```    | /user-blacklists              | Yes      | No    |
-| ```POST```   | /user-blacklists              | Yes      | No    |
-| ```PUT```    | /user-blacklists/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /user-blacklists/*```{id}```* | Yes      | No    |
-| ```GET```    | /user-blacklists/*```{id}```* | Yes      | No    |
+| ```GET```    | /user-blacklists              | Yes      | Yes   |
+| ```POST```   | /user-blacklists              | Yes      | Yes   |
+| ```PUT```    | /user-blacklists/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /user-blacklists/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /user-blacklists/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /user-blacklists/filter       | No       | No    |
 
-# UserGroups
+# (?? - many to many) UserGroups
 
 > Mapping:
 > - Group
