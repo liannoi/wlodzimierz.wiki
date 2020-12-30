@@ -17,62 +17,62 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 # Users
 
-| Method       | Endpoint             | Critical | Ready   |
-|--------------|----------------------|----------|---------|
-| ```GET```    | /users               | No       | Unknown |
-| ```POST```   | /users/signup        | Yes      | Unknown |
-| ```POST```   | /users/signin        | Yes      | Unknown |
-| ```PUT```    | /users/*```{id}```*  | Yes      | Unknown |
-| ```DELETE``` | /users/*```{id}```*  | Yes      | Unknown |
-| ```GET```    | /users/*```{jwt}```* | Yes      | Unknown |
-| ```GET```    | /users/filter        | No       | Unknown |
+| Method       | Endpoint             | Critical | Ready |
+|--------------|----------------------|----------|-------|
+| ```GET```    | /users               | No       | No    |
+| ```POST```   | /users/signup        | Yes      | Yes   |
+| ```POST```   | /users/signin        | Yes      | Yes   |
+| ```PUT```    | /users/*```{id}```*  | Yes      | Yes   |
+| ```DELETE``` | /users/*```{id}```*  | Yes      | Yes   |
+| ```GET```    | /users/*```{jwt}```* | Yes      | Yes   |
+| ```GET```    | /users/filter        | No       | No    |
 
 ---
 
-| Method       | Endpoint                                    | Critical | Ready   |
-|--------------|---------------------------------------------|----------|---------|
-| ```GET```    | /users/*```{user}```*/contacts              | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/conversation-messages | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/conversations         | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/group-administrators  | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/group-blacklists      | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/group-messages        | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/blacklists            | Yes      | Unknown |
-| ```GET```    | /users/*```{user}```*/groups                | Yes      | Unknown |
+| Method       | Endpoint                                    | Critical | Ready |
+|--------------|---------------------------------------------|----------|-------|
+| ```GET```    | /users/*```{user}```*/contacts              | Yes      | Yes   |
+| ```GET```    | /users/*```{user}```*/conversation-messages | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/conversations         | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/group-administrators  | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/group-blacklists      | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/group-messages        | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/blacklists            | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/groups                | Yes      | No    |
 
 # Contacts
 
 > Mapping:
 > - User
 
-| Method       | Endpoint               | Critical | Ready   |
-|--------------|------------------------|----------|---------|
-| ```GET```    | /contacts              | Yes      | Unknown |
-| ```POST```   | /contacts              | Yes      | Unknown |
-| ```PUT```    | /contacts/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /contacts/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /contacts/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /contacts/filter       | No       | Unknown |
+| Method       | Endpoint               | Critical | Ready |
+|--------------|------------------------|----------|-------|
+| ```GET```    | /contacts              | Yes      | Yes   |
+| ```POST```   | /contacts              | Yes      | Yes   |
+| ```PUT```    | /contacts/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /contacts/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /contacts/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /contacts/filter       | Yes      | Yes   |
 
 # Conversations
 
 > Mapping:
 > - User
 
-| Method       | Endpoint                    | Critical | Ready   |
-|--------------|-----------------------------|----------|---------|
-| ```GET```    | /conversations              | Yes      | Unknown |
-| ```POST```   | /conversations              | Yes      | Unknown |
-| ```PUT```    | /conversations/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /conversations/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /conversations/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /conversations/filter       | No       | Unknown |
+| Method       | Endpoint                    | Critical | Ready |
+|--------------|-----------------------------|----------|-------|
+| ```GET```    | /conversations              | Yes      | Yes   |
+| ```POST```   | /conversations              | Yes      | Yes   |
+| ```PUT```    | /conversations/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /conversations/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /conversations/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /conversations/filter       | No       | No    |
 
 ---
 
-| Method    | Endpoint                                       | Critical | Ready   |
-|-----------|------------------------------------------------|----------|---------|
-| ```GET``` | /conversations/*```{conversation}```*/messages | Yes      | Unknown |
+| Method    | Endpoint                                       | Critical | Ready |
+|-----------|------------------------------------------------|----------|-------|
+| ```GET``` | /conversations/*```{conversation}```*/messages | Yes      | No    |
 
 
 # ConversationMessages
@@ -81,14 +81,14 @@ This documentation is a kind of duplication of the already generated Swagger doc
 > - Conversation
 > - User
 
-| Method       | Endpoint                            | Critical | Ready   |
-|--------------|-------------------------------------|----------|---------|
-| ```GET```    | /conversation-messages              | Yes      | Unknown |
-| ```POST```   | /conversation-messages              | Yes      | Unknown |
-| ```PUT```    | /conversation-messages/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /conversation-messages/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /conversation-messages/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /conversation-messages/filter       | No       | Unknown |
+| Method       | Endpoint                            | Critical | Ready |
+|--------------|-------------------------------------|----------|-------|
+| ```GET```    | /conversation-messages              | Yes      | No    |
+| ```POST```   | /conversation-messages              | Yes      | No    |
+| ```PUT```    | /conversation-messages/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /conversation-messages/*```{id}```* | Yes      | No    |
+| ```GET```    | /conversation-messages/*```{id}```* | Yes      | No    |
+| ```GET```    | /conversation-messages/filter       | No       | No    |
 
 # GroupAdministrators
 
@@ -96,14 +96,14 @@ This documentation is a kind of duplication of the already generated Swagger doc
 > - Group
 > - User
 
-| Method       | Endpoint                           | Critical | Ready   |
-|--------------|------------------------------------|----------|---------|
-| ```GET```    | /group-administrators              | Yes      | Unknown |
-| ```POST```   | /group-administrators              | Yes      | Unknown |
-| ```PUT```    | /group-administrators/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /group-administrators/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /group-administrators/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /group-administrators/filter       | No       | Unknown |
+| Method       | Endpoint                           | Critical | Ready |
+|--------------|------------------------------------|----------|-------|
+| ```GET```    | /group-administrators              | Yes      | No    |
+| ```POST```   | /group-administrators              | Yes      | No    |
+| ```PUT```    | /group-administrators/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /group-administrators/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-administrators/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-administrators/filter       | No       | No    |
 
 # GroupBlacklists
 
@@ -111,14 +111,14 @@ This documentation is a kind of duplication of the already generated Swagger doc
 > - Group
 > - User
 
-| Method       | Endpoint                       | Critical | Ready   |
-|--------------|--------------------------------|----------|---------|
-| ```GET```    | /group-blacklists              | Yes      | Unknown |
-| ```POST```   | /group-blacklists              | Yes      | Unknown |
-| ```PUT```    | /group-blacklists/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /group-blacklists/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /group-blacklists/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /group-blacklists/filter       | No       | Unknown |
+| Method       | Endpoint                       | Critical | Ready |
+|--------------|--------------------------------|----------|-------|
+| ```GET```    | /group-blacklists              | Yes      | No    |
+| ```POST```   | /group-blacklists              | Yes      | No    |
+| ```PUT```    | /group-blacklists/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /group-blacklists/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-blacklists/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-blacklists/filter       | No       | No    |
 
 # GroupMessages
 
@@ -126,48 +126,48 @@ This documentation is a kind of duplication of the already generated Swagger doc
 > - Group
 > - User
 
-| Method       | Endpoint                     | Critical | Ready   |
-|--------------|------------------------------|----------|---------|
-| ```GET```    | /group-messages              | Yes      | Unknown |
-| ```POST```   | /group-messages              | Yes      | Unknown |
-| ```PUT```    | /group-messages/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /group-messages/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /group-messages/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /group-messages/filter       | No       | Unknown |
+| Method       | Endpoint                     | Critical | Ready |
+|--------------|------------------------------|----------|-------|
+| ```GET```    | /group-messages              | Yes      | No    |
+| ```POST```   | /group-messages              | Yes      | No    |
+| ```PUT```    | /group-messages/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /group-messages/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-messages/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-messages/filter       | No       | No    |
 
 # Groups
 
-| Method       | Endpoint             | Critical | Ready   |
-|--------------|----------------------|----------|---------|
-| ```GET```    | /groups              | Yes      | Unknown |
-| ```POST```   | /groups              | Yes      | Unknown |
-| ```PUT```    | /groups/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /groups/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /groups/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /groups/filter       | No       | Unknown |
+| Method       | Endpoint             | Critical | Ready |
+|--------------|----------------------|----------|-------|
+| ```GET```    | /groups              | Yes      | No    |
+| ```POST```   | /groups              | Yes      | No    |
+| ```PUT```    | /groups/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /groups/*```{id}```* | Yes      | No    |
+| ```GET```    | /groups/*```{id}```* | Yes      | No    |
+| ```GET```    | /groups/filter       | No       | No    |
 
 ---
 
-| Method    | Endpoint                               | Critical | Ready   |
-|-----------|----------------------------------------|----------|---------|
-| ```GET``` | /groups/*```{group}```*/administrators | Yes      | Unknown |
-| ```GET``` | /groups/*```{group}```*/blacklists     | Yes      | Unknown |
-| ```GET``` | /groups/*```{group}```*/messages       | Yes      | Unknown |
-| ```GET``` | /groups/*```{group}```*/users          | Yes      | Unknown |
+| Method    | Endpoint                               | Critical | Ready |
+|-----------|----------------------------------------|----------|-------|
+| ```GET``` | /groups/*```{group}```*/administrators | Yes      | No    |
+| ```GET``` | /groups/*```{group}```*/blacklists     | Yes      | No    |
+| ```GET``` | /groups/*```{group}```*/messages       | Yes      | No    |
+| ```GET``` | /groups/*```{group}```*/users          | Yes      | No    |
 
 # UserBlacklists
 
 > Mapping:
 > - User
 
-| Method       | Endpoint                      | Critical | Ready   |
-|--------------|-------------------------------|----------|---------|
-| ```GET```    | /user-blacklists              | Yes      | Unknown |
-| ```POST```   | /user-blacklists              | Yes      | Unknown |
-| ```PUT```    | /user-blacklists/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /user-blacklists/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /user-blacklists/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /user-blacklists/filter       | No       | Unknown |
+| Method       | Endpoint                      | Critical | Ready |
+|--------------|-------------------------------|----------|-------|
+| ```GET```    | /user-blacklists              | Yes      | No    |
+| ```POST```   | /user-blacklists              | Yes      | No    |
+| ```PUT```    | /user-blacklists/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /user-blacklists/*```{id}```* | Yes      | No    |
+| ```GET```    | /user-blacklists/*```{id}```* | Yes      | No    |
+| ```GET```    | /user-blacklists/filter       | No       | No    |
 
 # UserGroups
 
@@ -175,11 +175,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 > - Group
 > - User
 
-| Method       | Endpoint                  | Critical | Ready   |
-|--------------|---------------------------|----------|---------|
-| ```GET```    | /user-groups              | Yes      | Unknown |
-| ```POST```   | /user-groups              | Yes      | Unknown |
-| ```PUT```    | /user-groups/*```{id}```* | Yes      | Unknown |
-| ```DELETE``` | /user-groups/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /user-groups/*```{id}```* | Yes      | Unknown |
-| ```GET```    | /user-groups/filter       | No       | Unknown |
+| Method       | Endpoint                  | Critical | Ready |
+|--------------|---------------------------|----------|-------|
+| ```GET```    | /user-groups              | Yes      | No    |
+| ```POST```   | /user-groups              | Yes      | No    |
+| ```PUT```    | /user-groups/*```{id}```* | Yes      | No    |
+| ```DELETE``` | /user-groups/*```{id}```* | Yes      | No    |
+| ```GET```    | /user-groups/*```{id}```* | Yes      | No    |
+| ```GET```    | /user-groups/filter       | No       | No    |
