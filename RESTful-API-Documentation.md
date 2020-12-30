@@ -72,7 +72,7 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method    | Endpoint                                       | Critical | Ready |
 |-----------|------------------------------------------------|----------|-------|
-| ```GET``` | /conversations/*```{conversation}```*/messages | Yes      | No    |
+| ```GET``` | /conversations/*```{conversation}```*/messages | Yes      | Yes   |
 
 
 # ConversationMessages
