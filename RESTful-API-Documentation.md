@@ -83,11 +83,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint                            | Critical | Ready |
 |--------------|-------------------------------------|----------|-------|
-| ```GET```    | /conversation-messages              | Yes      | No    |
-| ```POST```   | /conversation-messages              | Yes      | No    |
-| ```PUT```    | /conversation-messages/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /conversation-messages/*```{id}```* | Yes      | No    |
-| ```GET```    | /conversation-messages/*```{id}```* | Yes      | No    |
+| ```GET```    | /conversation-messages              | Yes      | Yes   |
+| ```POST```   | /conversation-messages              | Yes      | Yes   |
+| ```PUT```    | /conversation-messages/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /conversation-messages/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /conversation-messages/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /conversation-messages/filter       | No       | No    |
 
 # GroupAdministrators
