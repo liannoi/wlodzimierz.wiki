@@ -148,12 +148,15 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 ---
 
-| Method    | Endpoint                               | Critical | Ready |
-|-----------|----------------------------------------|----------|-------|
-| ```GET``` | /groups/*```{group}```*/administrators | Yes      | No    |
-| ```GET``` | /groups/*```{group}```*/blacklists     | Yes      | No    |
-| ```GET``` | /groups/*```{group}```*/messages       | Yes      | No    |
-| ```GET``` | /groups/*```{group}```*/users          | Yes      | No    |
+| Method       | Endpoint                                     | Critical | Ready |
+|--------------|----------------------------------------------|----------|-------|
+| ```GET```    | /groups/*```{group}```*/administrators       | Yes      | No    |
+| ```GET```    | /groups/*```{group}```*/blacklists           | Yes      | No    |
+| ```GET```    | /groups/*```{group}```*/messages             | Yes      | No    |
+| ```GET```    | /groups/*```{group}```*/users                | Yes      | No    |
+| ```GET```    | /groups/*```{group}```*/users/*```{user}```* | Yes      | No    |
+| ```POST```   | /groups/*```{group}```*/users/*```{user}```* | Yes      | No    |
+| ```DELETE``` | /groups/*```{group}```*/users/*```{user}```* | Yes      | No    |
 
 # UserBlacklists
 
@@ -168,18 +171,3 @@ This documentation is a kind of duplication of the already generated Swagger doc
 | ```DELETE``` | /user-blacklists/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /user-blacklists/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /user-blacklists/filter       | No       | No    |
-
-# (?? - many to many) UserGroups
-
-> Mapping:
-> - Group
-> - User
-
-| Method       | Endpoint                  | Critical | Ready |
-|--------------|---------------------------|----------|-------|
-| ```GET```    | /user-groups              | Yes      | No    |
-| ```POST```   | /user-groups              | Yes      | No    |
-| ```PUT```    | /user-groups/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /user-groups/*```{id}```* | Yes      | No    |
-| ```GET```    | /user-groups/*```{id}```* | Yes      | No    |
-| ```GET```    | /user-groups/filter       | No       | No    |
