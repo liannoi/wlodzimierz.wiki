@@ -32,8 +32,8 @@ This documentation is a kind of duplication of the already generated Swagger doc
 | Method       | Endpoint                                    | Critical | Ready |
 |--------------|---------------------------------------------|----------|-------|
 | ```GET```    | /users/*```{user}```*/contacts              | Yes      | Yes   |
-| ```GET```    | /users/*```{user}```*/conversation-messages | Yes      | No    |
-| ```GET```    | /users/*```{user}```*/conversations         | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/conversation-messages | Yes      | Yes   |
+| ```GET```    | /users/*```{user}```*/conversations         | Yes      | Yes   |
 | ```GET```    | /users/*```{user}```*/group-administrators  | Yes      | No    |
 | ```GET```    | /users/*```{user}```*/group-blacklists      | Yes      | No    |
 | ```GET```    | /users/*```{user}```*/group-messages        | Yes      | No    |
@@ -98,11 +98,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint                           | Critical | Ready |
 |--------------|------------------------------------|----------|-------|
-| ```GET```    | /group-administrators              | Yes      | No    |
-| ```POST```   | /group-administrators              | Yes      | No    |
-| ```PUT```    | /group-administrators/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /group-administrators/*```{id}```* | Yes      | No    |
-| ```GET```    | /group-administrators/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-administrators              | Yes      | Yes   |
+| ```POST```   | /group-administrators              | Yes      | Yes   |
+| ```PUT```    | /group-administrators/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /group-administrators/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /group-administrators/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /group-administrators/filter       | No       | No    |
 
 # GroupBlacklists
@@ -113,11 +113,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint                       | Critical | Ready |
 |--------------|--------------------------------|----------|-------|
-| ```GET```    | /group-blacklists              | Yes      | No    |
-| ```POST```   | /group-blacklists              | Yes      | No    |
-| ```PUT```    | /group-blacklists/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /group-blacklists/*```{id}```* | Yes      | No    |
-| ```GET```    | /group-blacklists/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-blacklists              | Yes      | Yes   |
+| ```POST```   | /group-blacklists              | Yes      | Yes   |
+| ```PUT```    | /group-blacklists/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /group-blacklists/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /group-blacklists/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /group-blacklists/filter       | No       | No    |
 
 # GroupMessages
@@ -128,11 +128,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint                     | Critical | Ready |
 |--------------|------------------------------|----------|-------|
-| ```GET```    | /group-messages              | Yes      | No    |
-| ```POST```   | /group-messages              | Yes      | No    |
-| ```PUT```    | /group-messages/*```{id}```* | Yes      | No    |
-| ```DELETE``` | /group-messages/*```{id}```* | Yes      | No    |
-| ```GET```    | /group-messages/*```{id}```* | Yes      | No    |
+| ```GET```    | /group-messages              | Yes      | Yes   |
+| ```POST```   | /group-messages              | Yes      | Yes   |
+| ```PUT```    | /group-messages/*```{id}```* | Yes      | Yes   |
+| ```DELETE``` | /group-messages/*```{id}```* | Yes      | Yes   |
+| ```GET```    | /group-messages/*```{id}```* | Yes      | Yes   |
 | ```GET```    | /group-messages/filter       | No       | No    |
 
 # Groups
