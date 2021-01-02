@@ -1,5 +1,9 @@
 This documentation is a kind of duplication of the already generated Swagger documentation, but at the same time, this documentation serves for slightly different purposes. The purpose of this documentation is to convey the basic principles of designing a RESTful Web API, to clarify the problems that I had, and the solution is as follows.
 
+> The documentation is under active development.
+>
+> In the future, the attributes of the tables **Critical** and **Ready** will be removed, they are needed only at first - to simplify and speed up the development process.
+
 **Endpoints:**
 
 - [Users](#users)
@@ -11,7 +15,6 @@ This documentation is a kind of duplication of the already generated Swagger doc
 - [GroupMessages](#groupmessages)
 - [Groups](#groups)
 - [UserBlacklists](#userblacklists)
-- [UserGroups](#usergroups)
 
 ---
 
@@ -34,11 +37,11 @@ This documentation is a kind of duplication of the already generated Swagger doc
 | ```GET```    | /users/*```{user}```*/contacts              | Yes      | Yes   |
 | ```GET```    | /users/*```{user}```*/conversation-messages | Yes      | Yes   |
 | ```GET```    | /users/*```{user}```*/conversations         | Yes      | Yes   |
-| ```GET```    | /users/*```{user}```*/group-administrators  | Yes      | No    |
-| ```GET```    | /users/*```{user}```*/group-blacklists      | Yes      | No    |
-| ```GET```    | /users/*```{user}```*/group-messages        | Yes      | No    |
-| ```GET```    | /users/*```{user}```*/blacklists            | Yes      | No    |
-| ```GET```    | /users/*```{user}```*/groups                | Yes      | No    |
+| ```GET```    | /users/*```{user}```*/group-administrators  | No       | No    |
+| ```GET```    | /users/*```{user}```*/group-blacklists      | No       | No    |
+| ```GET```    | /users/*```{user}```*/group-messages        | No       | No    |
+| ```GET```    | /users/*```{user}```*/blacklists            | No       | No    |
+| ```GET```    | /users/*```{user}```*/groups                | No       | No    |
 
 # Contacts
 
@@ -150,13 +153,13 @@ This documentation is a kind of duplication of the already generated Swagger doc
 
 | Method       | Endpoint                                     | Critical | Ready |
 |--------------|----------------------------------------------|----------|-------|
-| ```GET```    | /groups/*```{group}```*/administrators       | Yes      | No    |
-| ```GET```    | /groups/*```{group}```*/blacklists           | Yes      | No    |
-| ```GET```    | /groups/*```{group}```*/messages             | Yes      | No    |
-| ```GET```    | /groups/*```{group}```*/users                | Yes      | No    |
-| ```GET```    | /groups/*```{group}```*/users/*```{user}```* | Yes      | No    |
-| ```POST```   | /groups/*```{group}```*/users/*```{user}```* | Yes      | No    |
-| ```DELETE``` | /groups/*```{group}```*/users/*```{user}```* | Yes      | No    |
+| ```GET```    | /groups/*```{group}```*/administrators       | No       | No    |
+| ```GET```    | /groups/*```{group}```*/blacklists           | No       | No    |
+| ```GET```    | /groups/*```{group}```*/messages             | No       | No    |
+| ```GET```    | /groups/*```{group}```*/users                | No       | No    |
+| ```GET```    | /groups/*```{group}```*/users/*```{user}```* | No       | No    |
+| ```POST```   | /groups/*```{group}```*/users/*```{user}```* | No       | No    |
+| ```DELETE``` | /groups/*```{group}```*/users/*```{user}```* | No       | No    |
 
 # UserBlacklists
 
