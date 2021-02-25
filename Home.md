@@ -91,7 +91,7 @@ docker-compose up -d
 > Or just run the simplified command to deploy the composition.
 >
 > ```
-> docker-compose pull && docker-compose build && docker-compose up -d
+> docker-compose pull && docker-compose up --build -d
 > ```
 
 ---
