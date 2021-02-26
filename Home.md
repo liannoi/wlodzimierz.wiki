@@ -26,14 +26,14 @@ Thus, you will need the following tools:
 
 ## Classic
 
-![.NET 5 - Classic build](https://github.com/liannoi/wlodzimierz/workflows/.NET%205%20-%20Classic%20build/badge.svg)
+![.NET 5 - Classic build](https://github.com/liannoi/wlodzimierz/actions/workflows/%D1%81lassic-build.yml/badge.svg)
 
 > There are no instructions due to technical limitations (during development, a
 > strategy with Docker is used on macOS Big Sur operating system).
 
 ## Docker
 
-![.NET 5 - Deployment in Docker](https://github.com/liannoi/wlodzimierz/workflows/.NET%205%20-%20Deployment%20in%20Docker/badge.svg)
+![.NET 5 - Deployment in Docker](https://github.com/liannoi/wlodzimierz/actions/workflows/docker-dev-build.yml/badge.svg)
 
 Use the following instructions to deploy in Docker containers as composition
 using Docker Compose.
